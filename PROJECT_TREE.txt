@@ -1,0 +1,95 @@
+修仙战棋项目文件层级（含当前已用与后续预留）
+
+根目录
+  AGENTS.md
+  CMakeLists.txt
+  PROJECT_TREE.txt
+  build/ （本机生成，构建产物目录）
+
+当前已实现（MVP）
+  src/
+    app/
+      main.cpp
+    core/
+      derivation/
+        attribute_derivation.h
+        attribute_derivation.cpp
+        fate_profile.h
+        siphash24.h
+        siphash24.cpp
+      sim/
+        action.h
+      state/
+        board_state.h
+        unit_state.h
+        game_state.h
+      systems/
+        movement_system.h
+        movement_system.cpp
+        combat_system.h
+        combat_system.cpp
+        turn_system.h
+        turn_system.cpp
+    engine/
+      input/
+        input_mapper.h
+        input_mapper.cpp
+      render/
+        renderer2d.h
+        renderer2d.cpp
+
+后续预留（尚未创建，仅用于指导扩展）
+  assets/
+    textures/
+    fonts/
+    sfx/
+  src/
+    app/
+      modes/
+        main_menu_mode.*
+        battle_mode.*
+        replay_mode.*
+      scenario/
+        scenario_loader.*
+        victory_conditions.*
+      save/
+        save_game.*
+        replay_io.*
+    core/
+      data/
+        terrain_defs.*
+        skill_defs.*
+        status_defs.*
+        unit_archetype_defs.*
+        config_validation.*
+      rules/
+        range_rules.*
+        element_rules.*
+        growth_rules.*
+        formulas.*
+      systems/
+        effect_system.*
+        status_system.*
+        skill_system.*
+        targeting_system.*
+      sim/
+        state_diff.*
+        replay_log.*
+        rng_state.*
+      view/
+        game_view.*
+    engine/
+      assets/
+        asset_cache.*
+      ui/
+        hud.*
+        panels.*
+      render/
+        fx_renderer.*
+      input/
+        intent_mapping.*
+    ai/
+      ai_interface.*
+      evaluators.*
+      search.*
+
